@@ -1,0 +1,12 @@
+pandas>=2.2
+numpy>=1.26
+matplotlib>=3.8
+scikit-learn>=1.5
+xgboost>=2.1
+shap>=0.46
+statsmodels>=0.14
+openpyxl>=3.1
+pymysql>=1.1
+google-cloud-bigquery>=3.25
+db-dtypes>=1.2
+jupyter
