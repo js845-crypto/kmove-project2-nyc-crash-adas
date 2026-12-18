@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>뉴욕시 교통사고 × 자율주행 대시보드</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.js"></script>
+<style>
+  :root { --ink:#1d2433; --sub:#5b6474; --line:#e3e6ec; --bg:#f6f7f9; --card:#fff;
+          --c1:#2f6fb3; --c2:#e0622c; --c3:#7a8494; --c4:#3c9a6b; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif; color:var(--ink); background:var(--bg); }
+  header { background:#16233a; color:#fff; padding:22px 32px 0; }
+  header h1 { margin:0 0 4px; font-size:22px; }
+  header p { margin:0 0 16px; color:#b9c3d6; font-size:13px; }
+  nav { display:flex; gap:4px; }
+  nav button { border:0; background:transparent; color:#b9c3d6; padding:10px 16px; font-size:14px; cursor:pointer; border-radius:8px 8px 0 0; }
+  nav button.on { background:var(--bg); color:var(--ink); font-weight:600; }
+  main { padding:24px 32px 40px; max-width:1280px; margin:0 auto; }
+  .page { display:none; } .page.on { display:block; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:14px; margin-bottom:16px; }
+  .kpi { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+  .kpi .l { color:var(--sub); font-size:12px; } .kpi .v { font-size:26px; font-weight:700; margin-top:6px; }
+  .kpi .s { color:var(--sub); font-size:12px; margin-top:4px; }
+  .grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
+  .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:16px 18px; }
+  .card h3 { margin:0 0 4px; font-size:15px; } .card .d { color:var(--sub); font-size:12px; margin-bottom:10px; }
+  .wide { grid-column:1 / -1; }
+  .note { background:#fff8ec; border:1px solid #f3dfb8; border-radius:10px; padding:12px 14px; font-size:13px; color:#5c4a24; margin-top:16px; line-height:1.6; }
+  table { width:100%; border-collapse:collapse; font-size:13px; }
+  th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:right; }
+  th:first-child, td:first-child { text-align:left; } th { color:var(--sub); font-weight:600; }
+  .heat { display:grid; grid-template-columns:28px repeat(24,1fr); gap:2px; font-size:10px; }
+  .heat div { height:24px; display:flex; align-items:center; justify-content:center; border-radius:3px; }
+  canvas { max-height:300px; }
+  footer { color:var(--sub); font-size:12px; text-align:center; padding:0 0 30px; }
+  @media (max-width:900px) { .kpis { grid-template-columns:1fr 1fr; } .grid { grid-template-columns:1fr; } }
+</style>
+</head>
+<body>
+<header>
+  <h1>뉴욕시 교통사고 데이터로 본 자율주행·ADAS의 사고 감소 잠재력</h1>
+  <p>NYPD Motor Vehicle Collisions 2012.07 ~ 2026.06 (BigQuery 공개 데이터) · 개인 프로젝트 · 방주성</p>
+  <nav id="nav">
+    <button class="on" data-p="p1">현황</button>
+    <button data-p="p2">사고 원인</button>
+    <button data-p="p3">언제·어디서</button>
+    <button data-p="p4">부상 위험 모델</button>
+    <button data-p="p5">예측·시나리오</button>
+  </nav>
+</header>
+<main>
+  <section class="page on" id="p1">
+    <div class="kpis" id="k1"></div>
+    <div class="grid">
+      <div class="card wide"><h3>연도별 사고 건수와 부상자</h3><div class="d">사고는 2019년보다 60% 줄었지만 부상자는 19%만 줄었다</div><canvas id="cYear"></canvas></div>
+    </div>
+  </section>
+  <section class="page" id="p2">
+    <div class="kpis" id="k2"></div>
+    <div class="grid">
+      <div class="card"><h3>원인 그룹별 사고 건수 (2025, 미상 제외)</h3><div class="d">주황 = 운전자 요인</div><canvas id="cFactor"></canvas></div>
+      <div class="card"><h3>원인 그룹별 부상 사고 비율 (%)</h3><div class="d">보행자·자전거 측 요인, 판단·조작 실수가 가장 위험</div><canvas id="cFactorRate"></canvas></div>
+      <div class="card wide"><h3>원인 구성 추이 (2016 ~ 2025)</h3><div class="d">운전자 요인·인지/운전불능은 원인이 기록된 사고 대비, 미상은 전체 대비</div><canvas id="cShare"></canvas></div>
+    </div>
+  </section>
+  <section class="page" id="p3">
+    <div class="grid">
+      <div class="card wide"><h3>시간대별 사고 건수와 부상 사고 비율 (2022 ~ 2025)</h3><div class="d">사고는 오후 5시, 부상 비율은 저녁 7시 전후가 가장 높다</div><canvas id="cHour"></canvas></div>
+      <div class="card wide"><h3>요일 × 시간 사고 건수</h3><div class="d">숫자는 4년 합계 사고 건수(천 건), 색이 진할수록 많다</div><div class="heat" id="heat"></div></div>
+      <div class="card wide"><h3>자치구별 사고 건수와 부상 사고 비율</h3><div class="d">자치구가 기록되지 않은 사고(29%)는 제외</div><canvas id="cBorough"></canvas></div>
+    </div>
+  </section>
+  <section class="page" id="p4">
+    <div class="grid">
+      <div class="card"><h3>모델 성능 (2025년 평가)</h3><div class="d">2022 ~ 2024 학습, 2025 평가 · 표본 23,433건</div><table id="tMetric"></table></div>
+      <div class="card"><h3>변수 중요도 (SHAP)</h3><div class="d">평균 |SHAP| 비중(%), 원-핫 변수는 원래 변수로 합산</div><canvas id="cImp"></canvas></div>
+      <div class="card wide"><h3>원인 그룹별 평균 SHAP</h3><div class="d">+ 이면 그 원인일 때 부상 위험이 올라간다</div><canvas id="cCat"></canvas></div>
+    </div>
+  </section>
+  <section class="page" id="p5">
+    <div class="grid">
+      <div class="card"><h3>월별 사고 건수 예측</h3><div class="d">추세·계절 회귀, 2026.06 ~ 2027.05</div><canvas id="cFcC"></canvas></div>
+      <div class="card"><h3>월별 부상자 예측</h3><div class="d">지수평활(ETS), 2026.06 ~ 2027.05</div><canvas id="cFcI"></canvas></div>
+      <div class="card"><h3>시나리오별 감소율 (2025년 기준)</h3><div class="d">사고 / 부상자</div><canvas id="cSc"></canvas></div>
+      <div class="card"><h3>ADAS 기능별 기대 효과 (B 시나리오)</h3><div class="d">IIHS·HLDI 실도로 효과 적용</div><table id="tTech"></table></div>
+      <div class="card wide"><h3>앞으로 12개월에 적용하면</h3><table id="tScf"></table>
+        <div class="note">원인 코드의 30%가 '미상'이라 시나리오에서 빠진다. ADAS 효과는 미국 전체 신고 사고 기준이고, C는 자율주행차가 판단은 사람처럼 한다는 보수적인 가정이다. 정책 효과를 단정하는 값이 아니라 규모를 가늠하기 위한 추정이다.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>데이터: bigquery-public-data.new_york_mv_collisions · ADAS 효과: IIHS·HLDI (2023) · 자율주행 가정: Mueller et al., IIHS (2020)</footer>
+<script>
+const D = {"kpi": {"crashes25": 85546, "injured25": 49634, "killed25": 229, "rate25": 43.7, "crashes19": 211486, "injured19": 61391, "rate19": 21.5, "human": 94.4, "av": 41.7, "unknown": 30.2, "auc": 0.718}, "yearly": {"labels": [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], "crashes": [203742, 206046, 217708, 229833, 231007, 231564, 211486, 112918, 110558, 103887, 96607, 91316, 85546], "injured": [55128, 51230, 51369, 60317, 60656, 61940, 61391, 44615, 51785, 51933, 54252, 54030, 49634], "rate": [19.8, 18.3, 17.5, 19.2, 19.3, 19.8, 21.5, 29.5, 35.1, 37.9, 41.9, 44.1, 43.7]}, "factor": {"labels": ["주의 분산·인지 오류", "판단·조작 실수", "차로 변경·통행 위반", "안전거리 미확보", "과속·난폭 운전", "후진", "음주·약물·졸음·건강", "차량 결함", "보행자·자전거 측 요인", "도로·환경"], "crashes": [22404, 12715, 7999, 4694, 3505, 2547, 2511, 1159, 1114, 1052], "rate": [45.8, 60.6, 29.3, 46.3, 50.2, 22.9, 43.6, 35.5, 82.6, 42.4], "human": [1, 1, 1, 1, 1, 1, 1, 0, 0, 0]}, "share": {"labels": [2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025], "human": [94.8, 95.1, 95.2, 95.6, 94.6, 94.8, 94.8, 95.2, 94.7, 94.4], "av": [40.4, 35.9, 37.3, 40.1, 41.4, 39.4, 40.3, 40.6, 40.7, 41.7], "unknown": [31.1, 24.6, 24.8, 26.5, 29.6, 28.5, 27.1, 27.5, 28.7, 30.2]}, "hour": {"labels": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23], "crashes": [17029, 9023, 7377, 6862, 7747, 7826, 10496, 14145, 20012, 17361, 16596, 17143, 18449, 18623, 21453, 22377, 23321, 23563, 21151, 18761, 16390, 15102, 13918, 12631], "rate": [39.9, 36.2, 34.6, 34.1, 34.7, 34.0, 37.7, 39.7, 38.7, 37.4, 37.0, 39.5, 39.7, 42.0, 43.1, 44.5, 44.3, 45.5, 46.9, 47.3, 46.9, 46.9, 44.7, 41.2]}, "heat": {"days": ["월", "화", "수", "목", "금", "토", "일"], "values": [[2329, 1141, 885, 781, 942, 1113, 1674, 2389, 3386, 2799, 2491, 2494, 2681, 2626, 3184, 3291, 3365, 3418, 2858, 2442, 2071, 1854, 1592, 1409], [1965, 810, 549, 542, 550, 837, 1570, 2396, 3557, 3042, 2695, 2689, 2784, 2809, 3115, 3394, 3525, 3563, 3232, 2653, 2219, 1916, 1668, 1521], [1979, 877, 663, 572, 635, 910, 1555, 2352, 3410, 2667, 2526, 2577, 2660, 2804, 3289, 3539, 3577, 3553, 3283, 2735, 2189, 1987, 1840, 1552], [2133, 938, 709, 617, 696, 884, 1551, 2327, 3434, 2781, 2574, 2588, 2816, 2638, 3217, 3463, 3563, 3677, 3226, 2884, 2420, 2065, 1898, 1652], [2452, 1120, 927, 760, 875, 967, 1592, 2296, 3198, 2681, 2524, 2553, 2973, 2991, 3358, 3632, 3802, 3760, 3235, 2997, 2621, 2526, 2392, 2327], [3018, 1997, 1748, 1688, 1865, 1470, 1290, 1252, 1663, 1867, 2072, 2222, 2455, 2531, 2734, 2590, 2845, 2867, 2793, 2680, 2570, 2511, 2410, 2316], [3153, 2140, 1896, 1902, 2184, 1645, 1264, 1133, 1364, 1524, 1714, 2020, 2080, 2224, 2556, 2468, 2644, 2725, 2524, 2370, 2300, 2243, 2118, 1854]]}, "borough": {"labels": ["브루클린", "퀸스", "맨해튼", "브롱크스", "스태튼아일랜드"], "crashes": [93347, 71976, 48943, 43081, 10916], "rate": [42.2, 40.4, 39.6, 40.8, 36.4]}, "forecast": {"hist_labels": ["2021-01", "2021-02", "2021-03", "2021-04", "2021-05", "2021-06", "2021-07", "2021-08", "2021-09", "2021-10", "2021-11", "2021-12", "2022-01", "2022-02", "2022-03", "2022-04", "2022-05", "2022-06", "2022-07", "2022-08", "2022-09", "2022-10", "2022-11", "2022-12", "2023-01", "2023-02", "2023-03", "2023-04", "2023-05", "2023-06", "2023-07", "2023-08", "2023-09", "2023-10", "2023-11", "2023-12", "2024-01", "2024-02", "2024-03", "2024-04", "2024-05", "2024-06", "2024-07", "2024-08", "2024-09", "2024-10", "2024-11", "2024-12", "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06", "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12", "2026-01", "2026-02", "2026-03", "2026-04", "2026-05"], "hist_crashes": [7719, 6976, 8262, 8754, 10290, 10611, 10003, 9880, 9898, 10205, 9377, 8583, 7915, 7391, 8860, 8550, 9464, 9478, 8885, 8923, 8884, 8960, 8184, 8393, 7464, 6884, 8180, 7772, 8995, 8191, 8243, 8014, 8293, 8717, 7860, 7994, 7542, 6841, 7861, 7161, 8196, 7967, 7496, 7640, 7842, 7796, 7364, 7610, 6482, 5988, 7035, 6924, 7636, 7483, 7410, 6989, 7537, 7537, 7148, 7377, 6773, 6492, 6759, 6665, 7413], "hist_injured": [3124, 2555, 3525, 4098, 5040, 5088, 4829, 4912, 4979, 5029, 4506, 4100, 3202, 3333, 4205, 4153, 4709, 4987, 4881, 4880, 4565, 4534, 4207, 4277, 3726, 3537, 4306, 4311, 5004, 4599, 5139, 4800, 4770, 5071, 4482, 4507, 4090, 3978, 4364, 4032, 4965, 4803, 4659, 4874, 4753, 4780, 4343, 4389, 3556, 3088, 4010, 3934, 4370, 4397, 4582, 4351, 4701, 4528, 4073, 4044, 3569, 3066, 3830, 3960, 4672], "fc_labels": ["2026-06", "2026-07", "2026-08", "2026-09", "2026-10", "2026-11", "2026-12", "2027-01", "2027-02", "2027-03", "2027-04", "2027-05"], "crashes": [7207, 6979, 6886, 7035, 7127, 6675, 6689, 6042, 5646, 6383, 6241, 6941], "crashes_lo": [6665, 6454, 6368, 6506, 6591, 6173, 6186, 5588, 5221, 5903, 5772, 6419], "crashes_hi": [7749, 7504, 7403, 7564, 7663, 7176, 7192, 6496, 6070, 6862, 6710, 7463], "injured": [4551, 4578, 4525, 4508, 4545, 4108, 4053, 3490, 3211, 3932, 3941, 4616], "injured_lo": [4278, 4303, 4253, 4237, 4272, 3861, 3810, 3280, 3018, 3696, 3704, 4339], "injured_hi": [4825, 4853, 4797, 4779, 4818, 4355, 4297, 3700, 3404, 4169, 4178, 4893]}, "scenario": {"labels": ["A. ADAS 50% 보급", "B. ADAS 전면 보급", "C. 자율주행 (IIHS 기준)", "D. 운전자 요인 전부 제거"], "crash": [4.4, 8.8, 29.1, 65.9], "injured": [5.6, 11.2, 30.1, 69.8], "n_crash": [3749, 7499, 24915, 56375], "n_injured": [2779, 5559, 14948, 34653], "n_killed": [20, 39, 43, 138]}, "scf": [{"시나리오": "현재 추세 유지", "감소율(%) 사고": 0.0, "감소율(%) 부상자": 0.0, "예측 사고(12개월)": 79851, "예측 부상자(12개월)": 50058}, {"시나리오": "A. ADAS 50% 보급", "감소율(%) 사고": 4.4, "감소율(%) 부상자": 5.6, "예측 사고(12개월)": 76338, "예측 부상자(12개월)": 47255}, {"시나리오": "B. ADAS 전면 보급", "감소율(%) 사고": 8.8, "감소율(%) 부상자": 11.2, "예측 사고(12개월)": 72824, "예측 부상자(12개월)": 44452}, {"시나리오": "C. 자율주행 (IIHS 기준)", "감소율(%) 사고": 29.1, "감소율(%) 부상자": 30.1, "예측 사고(12개월)": 56614, "예측 부상자(12개월)": 34991}, {"시나리오": "D. 운전자 요인 전부 제거", "감소율(%) 사고": 65.9, "감소율(%) 부상자": 69.8, "예측 사고(12개월)": 27229, "예측 부상자(12개월)": 15118}], "tech": [{"adas_tech": "보행자 감지 AEB", "대상 사고": 8888.0, "감소 사고": 2400.0, "감소 부상자": 2840.0}, {"adas_tech": "자동긴급제동(AEB)", "대상 사고": 4655.0, "감소 사고": 2328.0, "감소 부상자": 1724.0}, {"adas_tech": "후방 자동제동", "대상 사고": 2273.0, "감소 사고": 1773.0, "감소 부상자": 299.0}, {"adas_tech": "후측방 경고(BSD)", "대상 사고": 4443.0, "감소 사고": 622.0, "감소 부상자": 366.0}, {"adas_tech": "차로 이탈 경고(LDW)", "대상 사고": 3423.0, "감소 사고": 377.0, "감소 부상자": 329.0}], "metrics": [{"모델": "기준선(평균 비율)", "ROC-AUC": 0.5, "PR-AUC": 0.448, "정확도": 0.552, "F1": 0.0, "Brier": 0.248}, {"모델": "로지스틱 회귀", "ROC-AUC": 0.692, "PR-AUC": 0.671, "정확도": 0.658, "F1": 0.484, "Brier": 0.217}, {"모델": "XGBoost", "ROC-AUC": 0.718, "PR-AUC": 0.693, "정확도": 0.672, "F1": 0.513, "Brier": 0.209}], "imp": {"labels": ["이륜차·PM 포함", "사고 원인 그룹", "관련 차량 수", "위도", "1번 차종", "시간대", "경도", "2번 차종(없으면 단독)", "월", "자치구"], "values": [27.5, 17.4, 9.3, 7.4, 6.9, 6.6, 5.8, 5.4, 3.9, 3.5]}, "cat": {"labels": ["보행자·자전거 측 요인", "판단·조작 실수", "안전거리 미확보", "음주·약물·졸음·건강", "주의 분산·인지 오류", "과속·난폭 운전", "차량 결함", "도로·환경", "기타·미상", "차로 변경·통행 위반", "후진"], "values": [1.325, 0.516, 0.151, 0.124, 0.063, 0.025, 0.02, -0.046, -0.199, -0.579, -0.586]}};
+const C = { blue:"#2f6fb3", orange:"#e0622c", gray:"#9aa3b2", green:"#3c9a6b", purple:"#7b6bb0", light:"#c9d6ea" };
+const fmt = n => Number(n).toLocaleString("ko-KR");
+Chart.defaults.font.family = '"Pretendard","Noto Sans KR","Malgun Gothic",sans-serif';
+Chart.defaults.color = "#5b6474";
+Chart.defaults.plugins.legend.labels.boxWidth = 12;
+
+function kpis(id, items) {
+  document.getElementById(id).innerHTML = items.map(([l, v, s]) =>
+    `<div class="kpi"><div class="l">${l}</div><div class="v">${v}</div><div class="s">${s}</div></div>`).join("");
+}
+const K = D.kpi;
+kpis("k1", [["2025년 사고", fmt(K.crashes25) + "건", "2019년 " + fmt(K.crashes19) + "건"],
+            ["2025년 부상자", fmt(K.injured25) + "명", "2019년 " + fmt(K.injured19) + "명"],
+            ["2025년 사망자", fmt(K.killed25) + "명", "보행자·자전거·운전자 합계"],
+            ["부상 사고 비율", K.rate25 + "%", "2019년 " + K.rate19 + "%"]]);
+kpis("k2", [["운전자 요인", K.human + "%", "원인이 기록된 사고 중 (2025)"],
+            ["인지 오류·운전불능", K.av + "%", "자율주행이 막을 수 있는 유형 (IIHS 기준)"],
+            ["원인 미상", K.unknown + "%", "전체 사고 중"],
+            ["부상 위험 모델", "AUC " + K.auc, "XGBoost, 2025년 평가"]]);
+
+const made = {};
+function once(id, fn) { if (!made[id]) { made[id] = true; fn(); } }
+function draw(p) {
+  if (p === "p1") once(p, () => {
+    new Chart(cYear, { data: { labels: D.yearly.labels, datasets: [
+      { type: "bar", order: 1, label: "사고 건수", data: D.yearly.crashes, backgroundColor: C.light, yAxisID: "y" },
+      { type: "line", order: 0, label: "부상자", data: D.yearly.injured, borderColor: C.orange, backgroundColor: C.orange, yAxisID: "y" },
+      { type: "line", order: 0, label: "부상 사고 비율(%)", data: D.yearly.rate, borderColor: C.green, borderDash: [5, 4], yAxisID: "y2" } ] },
+      options: { scales: { y: { ticks: { callback: v => fmt(v) } }, y2: { position: "right", min: 0, max: 60, grid: { display: false } } } } });
+  });
+  if (p === "p2") once(p, () => {
+    const col = D.factor.human.map(h => h ? C.orange : C.gray);
+    new Chart(cFactor, { type: "bar", data: { labels: D.factor.labels, datasets: [{ data: D.factor.crashes, backgroundColor: col }] },
+      options: { indexAxis: "y", plugins: { legend: { display: false } } } });
+    new Chart(cFactorRate, { type: "bar", data: { labels: D.factor.labels, datasets: [{ data: D.factor.rate, backgroundColor: col }] },
+      options: { indexAxis: "y", plugins: { legend: { display: false } }, scales: { x: { max: 100 } } } });
+    new Chart(cShare, { type: "line", data: { labels: D.share.labels, datasets: [
+      { label: "운전자 요인", data: D.share.human, borderColor: C.orange },
+      { label: "인지 오류·운전불능", data: D.share.av, borderColor: C.blue },
+      { label: "원인 미상", data: D.share.unknown, borderColor: C.gray, borderDash: [5, 4] } ] },
+      options: { scales: { y: { min: 0, max: 100 } } } });
+  });
+  if (p === "p3") once(p, () => {
+    new Chart(cHour, { data: { labels: D.hour.labels.map(h => h + "시"), datasets: [
+      { type: "bar", order: 1, label: "사고 건수", data: D.hour.crashes, backgroundColor: C.light, yAxisID: "y" },
+      { type: "line", order: 0, label: "부상 사고 비율(%)", data: D.hour.rate, borderColor: C.orange, yAxisID: "y2" } ] },
+      options: { scales: { y2: { position: "right", min: 30, max: 50, grid: { display: false } } } } });
+    const vals = D.heat.values.flat(), mx = Math.max(...vals), mn = Math.min(...vals);
+    let html = "<div></div>" + Array.from({ length: 24 }, (_, i) => `<div>${i}</div>`).join("");
+    D.heat.days.forEach((d, r) => {
+      html += `<div>${d}</div>` + D.heat.values[r].map(v => {
+        const t = (v - mn) / (mx - mn), a = (0.08 + 0.92 * t).toFixed(2);
+        return `<div title="${d} ${fmt(v)}건" style="background:rgba(47,111,179,${a});color:${t > 0.55 ? "#fff" : "#1d2433"}">${(v / 1000).toFixed(1)}</div>`;
+      }).join("");
+    });
+    heat.innerHTML = html;
+    new Chart(cBorough, { data: { labels: D.borough.labels, datasets: [
+      { type: "bar", order: 1, label: "사고 건수 (4년)", data: D.borough.crashes, backgroundColor: C.blue, yAxisID: "y" },
+      { type: "line", order: 0, label: "부상 사고 비율(%)", data: D.borough.rate, borderColor: C.orange, yAxisID: "y2" } ] },
+      options: { scales: { y2: { position: "right", min: 30, max: 50, grid: { display: false } } } } });
+  });
+  if (p === "p4") once(p, () => {
+    tMetric.innerHTML = "<tr><th>모델</th><th>ROC-AUC</th><th>PR-AUC</th><th>정확도</th><th>F1</th></tr>" +
+      D.metrics.map(r => `<tr><td>${r["모델"]}</td><td>${r["ROC-AUC"].toFixed(3)}</td><td>${r["PR-AUC"].toFixed(3)}</td><td>${r["정확도"].toFixed(3)}</td><td>${r["F1"].toFixed(3)}</td></tr>`).join("");
+    new Chart(cImp, { type: "bar", data: { labels: D.imp.labels, datasets: [{ data: D.imp.values, backgroundColor: C.orange }] },
+      options: { indexAxis: "y", plugins: { legend: { display: false } } } });
+    new Chart(cCat, { type: "bar", data: { labels: D.cat.labels, datasets: [{ data: D.cat.values,
+      backgroundColor: D.cat.values.map(v => v > 0 ? C.orange : C.blue) }] },
+      options: { plugins: { legend: { display: false } } } });
+  });
+  if (p === "p5") once(p, () => {
+    const F = D.forecast, labels = F.hist_labels.concat(F.fc_labels), pad = Array(F.hist_labels.length).fill(null);
+    function fcChart(el, hist, mid, lo, hi, color) {
+      new Chart(el, { type: "line", data: { labels, datasets: [
+        { label: "실제", data: hist, borderColor: "#1d2433", pointRadius: 0, borderWidth: 1.5 },
+        { label: "예측", data: pad.concat(mid), borderColor: color, pointRadius: 0, borderWidth: 2 },
+        { label: "하한", data: pad.concat(lo), borderColor: "transparent", pointRadius: 0, fill: false },
+        { label: "95% 범위", data: pad.concat(hi), borderColor: "transparent", backgroundColor: color + "33", pointRadius: 0, fill: "-1" } ] },
+        options: { plugins: { legend: { labels: { filter: i => i.text !== "하한" } } }, scales: { x: { ticks: { maxTicksLimit: 8 } } } } });
+    }
+    fcChart(cFcC, F.hist_crashes, F.crashes, F.crashes_lo, F.crashes_hi, "#e0622c");
+    fcChart(cFcI, F.hist_injured, F.injured, F.injured_lo, F.injured_hi, "#2f6fb3");
+    new Chart(cSc, { type: "bar", data: { labels: D.scenario.labels, datasets: [
+      { label: "사고 감소율(%)", data: D.scenario.crash, backgroundColor: C.blue },
+      { label: "부상자 감소율(%)", data: D.scenario.injured, backgroundColor: C.orange } ] },
+      options: { indexAxis: "y" } });
+    tTech.innerHTML = "<tr><th>기능</th><th>대상 사고</th><th>감소 사고</th><th>감소 부상자</th></tr>" +
+      D.tech.map(r => `<tr><td>${r.adas_tech}</td><td>${fmt(r["대상 사고"])}</td><td>${fmt(r["감소 사고"])}</td><td>${fmt(r["감소 부상자"])}</td></tr>`).join("");
+    tScf.innerHTML = "<tr><th>시나리오</th><th>사고 감소율</th><th>부상자 감소율</th><th>예측 사고(12개월)</th><th>예측 부상자(12개월)</th></tr>" +
+      D.scf.map(r => `<tr><td>${r["시나리오"]}</td><td>${r["감소율(%) 사고"]}%</td><td>${r["감소율(%) 부상자"]}%</td><td>${fmt(r["예측 사고(12개월)"])}</td><td>${fmt(r["예측 부상자(12개월)"])}</td></tr>`).join("");
+  });
+}
+document.querySelectorAll("#nav button").forEach(b => b.onclick = () => {
+  document.querySelectorAll("#nav button, .page").forEach(e => e.classList.remove("on"));
+  b.classList.add("on"); document.getElementById(b.dataset.p).classList.add("on"); draw(b.dataset.p);
+});
+draw("p1");
+</script>
+</body>
+</html>
