@@ -1,0 +1,1088 @@
+factor,year,ped_involved,crashes,injury_crashes,injured,killed
+Unspecified,2016,false,60242,7151,10301,16
+Driver Inattention/Distraction,2016,false,47088,7546,10916,8
+Following Too Closely,2016,false,17470,3678,5510,1
+Failure to Yield Right-of-Way,2016,false,12550,2674,4082,6
+Backing Unsafely,2016,false,9535,311,429,0
+Passing or Lane Usage Improper,2016,false,7918,749,1003,1
+Passing Too Closely,2016,false,7184,319,413,0
+Unsafe Lane Changing,2016,false,7124,689,1022,1
+Other Vehicular,2016,false,6922,894,1314,0
+Turning Improperly,2016,false,6209,719,1041,0
+Unspecified,2016,true,4009,4009,4127,64
+Driver Inexperience,2016,false,3751,572,839,1
+Traffic Control Disregarded,2016,false,3719,1454,2358,10
+Fatigued/Drowsy,2016,false,3253,538,790,0
+Unsafe Speed,2016,false,3079,1102,1886,29
+Reaction to Uninvolved Vehicle,2016,false,2965,585,832,0
+Alcohol Involvement,2016,false,2542,716,1114,5
+Driver Inattention/Distraction,2016,true,2195,2195,2317,21
+Failure to Yield Right-of-Way,2016,true,2005,2004,2120,23
+Pavement Slippery,2016,false,1888,420,579,1
+Oversized Vehicle,2016,false,1729,78,111,0
+Lost Consciousness,2016,false,1437,221,278,1
+View Obstructed/Limited,2016,false,1398,247,352,0
+Prescription Medication,2016,false,949,118,164,0
+Outside Car Distraction,2016,false,946,162,236,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2016,false,942,588,611,6
+Aggressive Driving/Road Rage,2016,false,940,208,302,0
+Fell Asleep,2016,false,836,228,334,1
+Brakes Defective,2016,false,817,213,322,0
+Passenger Distraction,2016,false,799,181,207,0
+Physical Disability,2016,false,604,218,313,1
+Obstruction/Debris,2016,false,547,80,113,0
+Backing Unsafely,2016,true,514,514,542,5
+Glare,2016,false,510,103,151,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2016,true,462,462,479,13
+Failure to Keep Right,2016,false,384,67,88,0
+Pavement Defective,2016,false,306,89,108,0
+Steering Failure,2016,false,296,67,105,0
+Tire Failure/Inadequate,2016,false,280,61,87,1
+Animals Action,2016,false,227,25,31,0
+Illnes,2016,false,211,126,160,5
+Other Electronic Device,2016,false,170,24,35,0
+Driverless/Runaway Vehicle,2016,false,162,26,38,0
+View Obstructed/Limited,2016,true,161,161,169,1
+Glare,2016,true,151,151,159,0
+Illness,2016,false,146,20,39,0
+Lane Marking Improper/Inadequate,2016,false,136,14,25,0
+Accelerator Defective,2016,false,132,31,37,0
+Traffic Control Disregarded,2016,true,129,129,139,3
+Unsafe Speed,2016,true,119,119,156,4
+Aggressive Driving/Road Rage,2016,true,109,109,124,0
+Drugs (illegal),2016,false,105,52,82,2
+Other Vehicular,2016,true,104,104,111,1
+80,2016,false,95,13,20,0
+Traffic Control Device Improper/Non-Working,2016,false,91,23,49,0
+Passenger Distraction,2016,true,88,88,91,2
+Cell Phone (hand-Held),2016,false,86,14,28,0
+Driver Inexperience,2016,true,86,86,105,0
+Turning Improperly,2016,true,84,84,90,1
+Reaction to Other Uninvolved Vehicle,2016,false,79,4,4,0
+Alcohol Involvement,2016,true,78,78,110,7
+Passing or Lane Usage Improper,2016,true,64,64,73,1
+Pavement Slippery,2016,true,64,64,69,1
+Passing Too Closely,2016,true,62,62,63,1
+Using On Board Navigation Device,2016,false,30,6,10,0
+Drugs (Illegal),2016,false,27,9,13,0
+Following Too Closely,2016,true,27,27,31,0
+Cell Phone (hands-free),2016,false,27,6,6,0
+Reaction to Uninvolved Vehicle,2016,true,26,26,28,0
+Outside Car Distraction,2016,true,25,25,26,0
+Prescription Medication,2016,true,25,25,31,0
+Tinted Windows,2016,false,25,6,9,0
+Tow Hitch Defective,2016,false,24,2,2,0
+Physical Disability,2016,true,23,23,28,1
+Vehicle Vandalism,2016,false,22,1,1,0
+Other Lighting Defects,2016,false,22,4,7,0
+Eating or Drinking,2016,false,20,6,7,0
+Shoulders Defective/Improper,2016,false,17,2,6,0
+Fatigued/Drowsy,2016,true,16,16,19,0
+Oversized Vehicle,2016,true,15,15,16,0
+Unsafe Lane Changing,2016,true,13,13,14,0
+Brakes Defective,2016,true,12,12,16,0
+Headlights Defective,2016,false,12,4,5,0
+Obstruction/Debris,2016,true,11,11,11,0
+Other Electronic Device,2016,true,11,11,13,0
+1,2016,false,10,1,1,0
+Driverless/Runaway Vehicle,2016,true,9,9,9,0
+Windshield Inadequate,2016,false,9,2,3,0
+Lost Consciousness,2016,true,9,9,12,0
+Texting,2016,false,8,0,0,0
+Failure to Keep Right,2016,true,8,8,9,0
+Listening/Using Headphones,2016,false,8,3,3,0
+Illnes,2016,true,7,7,16,0
+Drugs (illegal),2016,true,6,6,6,1
+80,2016,true,6,6,6,0
+Cell Phone (hand-Held),2016,true,5,5,5,0
+Pavement Defective,2016,true,5,5,6,0
+Fell Asleep,2016,true,5,5,10,0
+Cell Phone (hand-held),2016,false,4,1,1,0
+Tire Failure/Inadequate,2016,true,4,4,9,0
+Traffic Control Device Improper/Non-Working,2016,true,3,3,3,0
+Tinted Windows,2016,true,3,3,3,0
+Other Lighting Defects,2016,true,2,2,2,0
+Vehicle Vandalism,2016,true,2,2,2,0
+Cell Phone (hands-free),2016,true,1,1,1,0
+Drugs (Illegal),2016,true,1,1,1,0
+Illness,2016,true,1,1,1,0
+Texting,2016,true,1,1,1,0
+Steering Failure,2016,true,1,1,3,0
+Accelerator Defective,2016,true,1,1,1,0
+Headlights Defective,2016,true,1,1,1,0
+Driver Inattention/Distraction,2017,false,51995,8546,12175,20
+Unspecified,2017,false,46771,5427,7795,11
+Following Too Closely,2017,false,22619,4542,6695,1
+Failure to Yield Right-of-Way,2017,false,13670,3020,4314,7
+Passing or Lane Usage Improper,2017,false,10712,922,1238,4
+Backing Unsafely,2017,false,10597,362,461,0
+Passing Too Closely,2017,false,9630,372,475,0
+Unsafe Lane Changing,2017,false,8993,885,1284,1
+Other Vehicular,2017,false,6443,886,1350,1
+Turning Improperly,2017,false,6072,771,1132,0
+Traffic Control Disregarded,2017,false,4315,1672,2659,4
+Driver Inexperience,2017,false,4223,576,831,6
+Reaction to Uninvolved Vehicle,2017,false,3882,729,1015,0
+Unspecified,2017,true,3486,3486,3608,54
+Unsafe Speed,2017,false,3466,1204,2005,41
+Alcohol Involvement,2017,false,2487,737,1186,8
+Failure to Yield Right-of-Way,2017,true,2415,2413,2574,12
+Driver Inattention/Distraction,2017,true,2397,2397,2549,28
+Pavement Slippery,2017,false,2365,479,651,0
+View Obstructed/Limited,2017,false,1667,294,459,0
+Oversized Vehicle,2017,false,1562,58,87,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2017,false,1047,594,612,7
+Aggressive Driving/Road Rage,2017,false,877,183,303,0
+Passenger Distraction,2017,false,809,133,170,0
+Brakes Defective,2017,false,780,225,394,0
+Fell Asleep,2017,false,726,222,306,1
+Backing Unsafely,2017,true,563,563,589,2
+Outside Car Distraction,2017,false,530,90,120,0
+Obstruction/Debris,2017,false,497,66,91,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2017,true,496,496,512,7
+Glare,2017,false,407,88,119,0
+Failure to Keep Right,2017,false,328,42,61,0
+Steering Failure,2017,false,312,70,94,0
+Tire Failure/Inadequate,2017,false,268,50,82,0
+Driverless/Runaway Vehicle,2017,false,266,14,15,0
+Fatigued/Drowsy,2017,false,265,92,136,0
+Pavement Defective,2017,false,248,66,92,1
+Illnes,2017,false,244,148,202,7
+Animals Action,2017,false,207,36,44,0
+Lost Consciousness,2017,false,205,145,192,3
+View Obstructed/Limited,2017,true,163,163,174,0
+Unsafe Speed,2017,true,136,136,193,8
+Traffic Control Disregarded,2017,true,129,129,168,1
+Drugs (illegal),2017,false,118,56,92,0
+Aggressive Driving/Road Rage,2017,true,117,117,145,0
+Accelerator Defective,2017,false,108,27,42,0
+Lane Marking Improper/Inadequate,2017,false,102,8,11,0
+Glare,2017,true,99,99,107,1
+Passing Too Closely,2017,true,96,96,101,1
+Turning Improperly,2017,true,95,95,114,1
+Driver Inexperience,2017,true,95,95,116,1
+Cell Phone (hand-Held),2017,false,87,26,40,0
+Traffic Control Device Improper/Non-Working,2017,false,79,20,35,0
+Pavement Slippery,2017,true,67,67,73,0
+Other Vehicular,2017,true,64,64,81,8
+Passing or Lane Usage Improper,2017,true,61,61,67,1
+Physical Disability,2017,false,59,26,29,0
+Alcohol Involvement,2017,true,52,52,71,3
+Other Electronic Device,2017,false,47,5,9,0
+Reaction to Uninvolved Vehicle,2017,true,36,36,41,0
+Using On Board Navigation Device,2017,false,31,2,3,0
+Following Too Closely,2017,true,29,29,35,0
+Tow Hitch Defective,2017,false,24,3,3,0
+Eating or Drinking,2017,false,24,2,4,0
+Prescription Medication,2017,false,21,7,7,0
+Brakes Defective,2017,true,18,18,22,0
+Outside Car Distraction,2017,true,17,17,19,1
+Unsafe Lane Changing,2017,true,17,17,17,0
+Tinted Windows,2017,false,17,3,5,0
+Vehicle Vandalism,2017,false,16,0,0,0
+Driverless/Runaway Vehicle,2017,true,15,15,14,1
+Passenger Distraction,2017,true,15,15,15,1
+Other Lighting Defects,2017,false,14,5,5,0
+Texting,2017,false,9,2,2,0
+Oversized Vehicle,2017,true,9,9,13,0
+Obstruction/Debris,2017,true,9,9,10,0
+Headlights Defective,2017,false,9,6,8,0
+Cell Phone (hands-free),2017,false,8,0,0,0
+Accelerator Defective,2017,true,7,7,10,0
+Shoulders Defective/Improper,2017,false,7,1,2,0
+Drugs (illegal),2017,true,6,6,38,2
+Other Lighting Defects,2017,true,4,4,4,0
+Windshield Inadequate,2017,false,4,1,4,0
+Fell Asleep,2017,true,3,3,4,0
+Failure to Keep Right,2017,true,3,3,3,0
+Traffic Control Device Improper/Non-Working,2017,true,3,3,3,0
+Illnes,2017,true,3,3,5,0
+Tinted Windows,2017,true,2,2,2,0
+Tire Failure/Inadequate,2017,true,2,2,2,0
+Listening/Using Headphones,2017,false,2,1,1,0
+Lost Consciousness,2017,true,2,2,5,0
+Cell Phone (hand-Held),2017,true,1,1,1,0
+Texting,2017,true,1,1,1,0
+Lane Marking Improper/Inadequate,2017,true,1,1,1,0
+Cell Phone (hands-free),2017,true,1,1,1,0
+Steering Failure,2017,true,1,1,1,0
+Driver Inattention/Distraction,2018,false,54450,9042,12759,12
+Unspecified,2018,false,47415,5744,8196,9
+Following Too Closely,2018,false,22250,4712,6956,3
+Failure to Yield Right-of-Way,2018,false,13741,3071,4458,9
+Backing Unsafely,2018,false,10861,408,530,0
+Passing or Lane Usage Improper,2018,false,10611,945,1243,4
+Passing Too Closely,2018,false,9850,413,524,0
+Unsafe Lane Changing,2018,false,8328,848,1236,5
+Other Vehicular,2018,false,6787,968,1554,1
+Turning Improperly,2018,false,5681,812,1143,2
+Reaction to Uninvolved Vehicle,2018,false,3876,780,1207,4
+Traffic Control Disregarded,2018,false,3818,1472,2352,5
+Driver Inexperience,2018,false,3499,581,849,2
+Unspecified,2018,true,3276,3274,3335,56
+Unsafe Speed,2018,false,3155,1118,1953,24
+Failure to Yield Right-of-Way,2018,true,2625,2625,2743,26
+Driver Inattention/Distraction,2018,true,2619,2619,2782,10
+Pavement Slippery,2018,false,2318,490,711,0
+Alcohol Involvement,2018,false,2250,641,989,3
+View Obstructed/Limited,2018,false,1786,273,383,2
+Oversized Vehicle,2018,false,1530,66,79,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2018,false,942,542,578,0
+Aggressive Driving/Road Rage,2018,false,846,202,307,0
+Brakes Defective,2018,false,805,239,386,0
+Passenger Distraction,2018,false,796,139,173,0
+Fell Asleep,2018,false,663,241,339,0
+Backing Unsafely,2018,true,547,547,578,4
+Obstruction/Debris,2018,false,501,83,109,0
+Outside Car Distraction,2018,false,480,85,114,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2018,true,438,438,458,9
+Glare,2018,false,378,82,113,0
+Pavement Defective,2018,false,323,97,119,0
+Failure to Keep Right,2018,false,313,46,62,2
+Tire Failure/Inadequate,2018,false,293,70,105,1
+Steering Failure,2018,false,292,59,82,0
+Fatigued/Drowsy,2018,false,247,81,105,0
+Illnes,2018,false,236,160,209,9
+Animals Action,2018,false,201,28,40,0
+Driverless/Runaway Vehicle,2018,false,195,20,24,0
+View Obstructed/Limited,2018,true,181,181,192,1
+Lost Consciousness,2018,false,175,147,194,8
+Drugs (illegal),2018,false,136,58,84,1
+Lane Marking Improper/Inadequate,2018,false,135,12,16,0
+Aggressive Driving/Road Rage,2018,true,129,129,134,1
+Traffic Control Disregarded,2018,true,122,122,150,3
+Unsafe Speed,2018,true,115,115,128,3
+Accelerator Defective,2018,false,115,33,48,0
+Traffic Control Device Improper/Non-Working,2018,false,95,35,63,0
+Cell Phone (hand-Held),2018,false,88,31,53,0
+Glare,2018,true,85,85,91,1
+Passing Too Closely,2018,true,82,82,84,0
+Driver Inexperience,2018,true,80,80,95,1
+Turning Improperly,2018,true,76,76,83,2
+Other Vehicular,2018,true,64,64,66,1
+Passing or Lane Usage Improper,2018,true,62,62,63,0
+Physical Disability,2018,false,59,31,49,2
+Alcohol Involvement,2018,true,55,55,74,2
+Pavement Slippery,2018,true,54,54,56,1
+Other Electronic Device,2018,false,40,12,15,0
+Reaction to Uninvolved Vehicle,2018,true,32,32,33,0
+Other Lighting Defects,2018,false,30,12,15,0
+Following Too Closely,2018,true,29,29,33,0
+Outside Car Distraction,2018,true,26,26,26,0
+Vehicle Vandalism,2018,false,24,2,2,0
+Using On Board Navigation Device,2018,false,22,4,4,0
+Eating or Drinking,2018,false,21,5,6,0
+Passenger Distraction,2018,true,16,16,17,0
+Prescription Medication,2018,false,15,5,6,0
+Oversized Vehicle,2018,true,14,14,14,0
+Cell Phone (hands-free),2018,false,14,5,10,0
+Tow Hitch Defective,2018,false,14,2,3,0
+Brakes Defective,2018,true,13,13,22,0
+Tinted Windows,2018,false,12,1,1,0
+Texting,2018,false,12,4,5,0
+Unsafe Lane Changing,2018,true,12,12,23,0
+Windshield Inadequate,2018,false,11,2,3,0
+Obstruction/Debris,2018,true,8,8,8,0
+Shoulders Defective/Improper,2018,false,8,1,2,0
+Headlights Defective,2018,false,7,3,3,0
+Accelerator Defective,2018,true,6,6,11,0
+Illnes,2018,true,6,6,12,2
+Fell Asleep,2018,true,5,5,6,0
+Driverless/Runaway Vehicle,2018,true,5,5,6,0
+Tinted Windows,2018,true,4,4,4,0
+Cell Phone (hand-Held),2018,true,3,3,3,0
+Pavement Defective,2018,true,3,3,3,0
+Listening/Using Headphones,2018,false,3,2,4,0
+Drugs (illegal),2018,true,2,2,3,0
+Physical Disability,2018,true,2,2,11,0
+Traffic Control Device Improper/Non-Working,2018,true,2,2,2,0
+Lost Consciousness,2018,true,2,2,4,0
+Lane Marking Improper/Inadequate,2018,true,2,2,2,0
+Steering Failure,2018,true,1,1,1,0
+Cell Phone (hands-free),2018,true,1,1,1,0
+Other Electronic Device,2018,true,1,1,2,0
+Failure to Keep Right,2018,true,1,1,1,0
+Tire Failure/Inadequate,2018,true,1,1,2,0
+Other Lighting Defects,2018,true,1,1,1,0
+Windshield Inadequate,2018,true,1,1,1,0
+Fatigued/Drowsy,2018,true,1,1,2,0
+Shoulders Defective/Improper,2018,true,1,1,1,0
+Driver Inattention/Distraction,2019,false,52565,9730,13790,11
+Unspecified,2019,false,46557,6076,8529,14
+Following Too Closely,2019,false,19070,4356,6485,0
+Failure to Yield Right-of-Way,2019,false,12354,3075,4464,3
+Passing or Lane Usage Improper,2019,false,9073,1012,1337,0
+Backing Unsafely,2019,false,8982,395,493,1
+Passing Too Closely,2019,false,8546,369,469,0
+Unsafe Lane Changing,2019,false,6666,792,1151,1
+Other Vehicular,2019,false,6230,1072,1608,2
+Turning Improperly,2019,false,4499,698,1020,2
+Unspecified,2019,true,3288,3288,3376,54
+Traffic Control Disregarded,2019,false,3270,1420,2263,8
+Reaction to Uninvolved Vehicle,2019,false,3249,674,969,1
+Driver Inexperience,2019,false,3148,571,862,2
+Unsafe Speed,2019,false,2830,1088,1845,35
+Driver Inattention/Distraction,2019,true,2621,2621,2770,27
+Failure to Yield Right-of-Way,2019,true,2400,2400,2510,24
+Alcohol Involvement,2019,false,2104,641,989,5
+Pavement Slippery,2019,false,1605,403,546,1
+View Obstructed/Limited,2019,false,1550,288,405,0
+Oversized Vehicle,2019,false,1256,54,74,1
+Aggressive Driving/Road Rage,2019,false,834,197,289,1
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2019,false,813,500,511,3
+Brakes Defective,2019,false,789,253,415,0
+Passenger Distraction,2019,false,689,123,150,0
+Fell Asleep,2019,false,660,211,299,0
+Backing Unsafely,2019,true,486,486,506,6
+Outside Car Distraction,2019,false,414,78,111,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2019,true,359,359,372,5
+Obstruction/Debris,2019,false,352,59,92,0
+Glare,2019,false,307,75,105,0
+Steering Failure,2019,false,300,76,96,0
+Tire Failure/Inadequate,2019,false,268,60,87,0
+Failure to Keep Right,2019,false,243,37,51,1
+Lost Consciousness,2019,false,232,190,282,6
+Pavement Defective,2019,false,220,69,82,0
+Illnes,2019,false,215,158,180,13
+Animals Action,2019,false,206,34,46,0
+Fatigued/Drowsy,2019,false,203,68,90,0
+View Obstructed/Limited,2019,true,197,197,201,0
+Driverless/Runaway Vehicle,2019,false,162,21,25,0
+Lane Marking Improper/Inadequate,2019,false,124,20,28,0
+Drugs (illegal),2019,false,113,53,70,0
+Accelerator Defective,2019,false,104,31,43,0
+Aggressive Driving/Road Rage,2019,true,102,102,112,1
+Traffic Control Disregarded,2019,true,101,101,127,4
+Unsafe Speed,2019,true,92,92,105,3
+Traffic Control Device Improper/Non-Working,2019,false,72,22,32,0
+Glare,2019,true,70,70,76,0
+Driver Inexperience,2019,true,69,69,78,1
+Passing Too Closely,2019,true,66,66,67,0
+Passing or Lane Usage Improper,2019,true,64,64,74,0
+Cell Phone (hand-Held),2019,false,63,17,23,0
+Other Vehicular,2019,true,56,56,62,1
+Turning Improperly,2019,true,55,55,61,0
+Alcohol Involvement,2019,true,53,53,71,4
+Physical Disability,2019,false,50,22,31,0
+Pavement Slippery,2019,true,45,45,58,0
+Tow Hitch Defective,2019,false,33,5,7,0
+Reaction to Uninvolved Vehicle,2019,true,33,33,38,0
+Following Too Closely,2019,true,30,30,44,0
+Outside Car Distraction,2019,true,22,22,22,0
+Other Electronic Device,2019,false,21,8,15,0
+Using On Board Navigation Device,2019,false,20,7,13,0
+Eating or Drinking,2019,false,19,6,9,0
+Vehicle Vandalism,2019,false,19,2,7,0
+Prescription Medication,2019,false,19,6,8,0
+Unsafe Lane Changing,2019,true,16,16,21,0
+Tinted Windows,2019,false,16,3,7,0
+Other Lighting Defects,2019,false,14,7,13,0
+Headlights Defective,2019,false,11,3,8,0
+Driverless/Runaway Vehicle,2019,true,11,11,16,2
+Cell Phone (hands-free),2019,false,11,3,3,0
+Oversized Vehicle,2019,true,10,10,12,0
+Shoulders Defective/Improper,2019,false,8,1,2,0
+Brakes Defective,2019,true,6,6,9,0
+Obstruction/Debris,2019,true,6,6,8,0
+Passenger Distraction,2019,true,5,5,5,0
+Drugs (illegal),2019,true,5,5,7,0
+Tire Failure/Inadequate,2019,true,4,4,4,0
+Lost Consciousness,2019,true,4,4,10,0
+Listening/Using Headphones,2019,false,4,2,2,0
+Texting,2019,false,4,0,0,0
+Physical Disability,2019,true,3,3,7,0
+Windshield Inadequate,2019,false,3,1,1,0
+Illnes,2019,true,3,3,12,1
+Accelerator Defective,2019,true,2,2,3,0
+Tinted Windows,2019,true,2,2,2,0
+Fell Asleep,2019,true,2,2,3,0
+Failure to Keep Right,2019,true,2,2,2,0
+Using On Board Navigation Device,2019,true,1,1,1,0
+Lane Marking Improper/Inadequate,2019,true,1,1,1,0
+Fatigued/Drowsy,2019,true,1,1,1,0
+Animals Action,2019,true,1,1,1,0
+Steering Failure,2019,true,1,1,1,0
+Prescription Medication,2019,true,1,1,2,0
+Pavement Defective,2019,true,1,1,1,0
+Unspecified,2020,false,27969,4826,6759,21
+Driver Inattention/Distraction,2020,false,26982,7465,10137,15
+Following Too Closely,2020,false,7568,2370,3565,1
+Failure to Yield Right-of-Way,2020,false,5795,2270,3124,7
+Passing or Lane Usage Improper,2020,false,4231,814,1102,6
+Passing Too Closely,2020,false,3985,287,341,0
+Backing Unsafely,2020,false,3725,250,301,1
+Other Vehicular,2020,false,3325,826,1231,0
+Unsafe Speed,2020,false,3126,1282,2088,52
+Unsafe Lane Changing,2020,false,2567,553,839,3
+Traffic Control Disregarded,2020,false,2445,1249,1824,22
+Turning Improperly,2020,false,2065,498,693,2
+Unspecified,2020,true,2059,2059,2115,41
+Driver Inexperience,2020,false,1903,534,742,6
+Reaction to Uninvolved Vehicle,2020,false,1788,560,830,0
+Driver Inattention/Distraction,2020,true,1644,1644,1744,14
+Alcohol Involvement,2020,false,1523,492,762,5
+Failure to Yield Right-of-Way,2020,true,1397,1397,1465,9
+Pavement Slippery,2020,false,1088,320,450,0
+View Obstructed/Limited,2020,false,825,228,300,0
+Aggressive Driving/Road Rage,2020,false,773,218,325,1
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2020,false,634,424,436,8
+Oversized Vehicle,2020,false,557,43,55,0
+Brakes Defective,2020,false,443,171,245,0
+Fell Asleep,2020,false,354,115,132,0
+Backing Unsafely,2020,true,304,304,317,3
+Obstruction/Debris,2020,false,263,63,99,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2020,true,254,254,269,6
+Steering Failure,2020,false,252,71,96,0
+Passenger Distraction,2020,false,238,88,113,0
+Outside Car Distraction,2020,false,217,65,88,0
+Lost Consciousness,2020,false,187,157,199,3
+Tire Failure/Inadequate,2020,false,185,51,69,0
+Illnes,2020,false,172,124,162,7
+Glare,2020,false,156,53,71,1
+View Obstructed/Limited,2020,true,137,137,139,3
+Fatigued/Drowsy,2020,false,133,49,70,0
+Pavement Defective,2020,false,133,62,79,0
+Unsafe Speed,2020,true,124,124,174,9
+Failure to Keep Right,2020,false,120,27,43,3
+Animals Action,2020,false,117,23,25,0
+Drugs (illegal),2020,false,97,40,58,0
+Driverless/Runaway Vehicle,2020,false,92,12,15,0
+Traffic Control Disregarded,2020,true,82,82,96,8
+Driver Inexperience,2020,true,68,68,76,3
+Aggressive Driving/Road Rage,2020,true,68,68,86,0
+Accelerator Defective,2020,false,66,24,28,0
+Passing Too Closely,2020,true,53,53,58,0
+Cell Phone (hand-Held),2020,false,47,20,29,0
+Glare,2020,true,46,46,45,2
+Turning Improperly,2020,true,43,43,49,0
+Traffic Control Device Improper/Non-Working,2020,false,42,16,23,0
+Physical Disability,2020,false,42,23,30,0
+Passing or Lane Usage Improper,2020,true,40,40,44,0
+Other Vehicular,2020,true,37,37,49,1
+Lane Marking Improper/Inadequate,2020,false,37,9,13,0
+Alcohol Involvement,2020,true,35,35,43,3
+Pavement Slippery,2020,true,22,22,25,0
+Following Too Closely,2020,true,21,21,24,0
+Reaction to Uninvolved Vehicle,2020,true,17,17,24,0
+Tinted Windows,2020,false,14,7,13,0
+Headlights Defective,2020,false,13,7,9,0
+Eating or Drinking,2020,false,12,5,6,0
+Outside Car Distraction,2020,true,12,12,13,0
+Using On Board Navigation Device,2020,false,11,7,13,0
+Other Lighting Defects,2020,false,11,4,6,0
+Vehicle Vandalism,2020,false,10,2,2,0
+Tow Hitch Defective,2020,false,10,1,2,0
+Unsafe Lane Changing,2020,true,10,10,12,0
+Prescription Medication,2020,false,10,8,8,0
+Obstruction/Debris,2020,true,8,8,7,1
+Driverless/Runaway Vehicle,2020,true,8,8,13,0
+Oversized Vehicle,2020,true,7,7,7,0
+Shoulders Defective/Improper,2020,false,6,1,1,0
+Lost Consciousness,2020,true,5,5,8,0
+Brakes Defective,2020,true,5,5,9,0
+Illnes,2020,true,5,5,10,2
+Other Electronic Device,2020,false,5,2,2,0
+Passenger Distraction,2020,true,4,4,4,0
+Cell Phone (hands-free),2020,false,4,3,4,0
+Traffic Control Device Improper/Non-Working,2020,true,4,4,4,0
+Failure to Keep Right,2020,true,3,3,3,0
+Accelerator Defective,2020,true,3,3,5,0
+Tinted Windows,2020,true,3,3,3,0
+Texting,2020,false,2,1,2,0
+Fell Asleep,2020,true,2,2,2,0
+Animals Action,2020,true,1,1,1,0
+Physical Disability,2020,true,1,1,1,0
+Cell Phone (hand-Held),2020,true,1,1,1,0
+Windshield Inadequate,2020,false,1,0,0,0
+Tire Failure/Inadequate,2020,true,1,1,1,0
+Vehicle Vandalism,2020,true,1,1,2,0
+Cell Phone (hands-free),2020,true,1,1,1,0
+Windshield Inadequate,2020,true,1,1,1,0
+Listening/Using Headphones,2020,false,1,1,1,0
+Drugs (illegal),2020,true,1,1,1,0
+Lane Marking Improper/Inadequate,2020,true,1,1,1,0
+Steering Failure,2020,true,1,1,2,0
+Fatigued/Drowsy,2020,true,1,1,1,0
+Unspecified,2021,false,26210,5735,7969,28
+Driver Inattention/Distraction,2021,false,24664,8076,10996,10
+Following Too Closely,2021,false,7262,2847,4132,0
+Failure to Yield Right-of-Way,2021,false,5696,2771,3759,2
+Passing or Lane Usage Improper,2021,false,4858,1156,1509,2
+Passing Too Closely,2021,false,4237,343,431,0
+Unsafe Speed,2021,false,3771,1604,2597,63
+Backing Unsafely,2021,false,3200,299,385,0
+Other Vehicular,2021,false,3040,884,1289,0
+Traffic Control Disregarded,2021,false,2973,1657,2484,10
+Turning Improperly,2021,false,2313,723,1007,3
+Unsafe Lane Changing,2021,false,2299,692,1014,3
+Unspecified,2021,true,2179,2179,2240,59
+Driver Inexperience,2021,false,2109,695,983,6
+Driver Inattention/Distraction,2021,true,1849,1849,1961,25
+Failure to Yield Right-of-Way,2021,true,1698,1698,1779,17
+Alcohol Involvement,2021,false,1690,553,830,10
+Reaction to Uninvolved Vehicle,2021,false,1511,541,794,0
+Pavement Slippery,2021,false,836,285,390,0
+View Obstructed/Limited,2021,false,830,326,440,0
+Aggressive Driving/Road Rage,2021,false,765,230,378,3
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2021,false,705,542,572,7
+Oversized Vehicle,2021,false,504,45,57,0
+Fell Asleep,2021,false,459,167,227,0
+Brakes Defective,2021,false,426,194,286,0
+Backing Unsafely,2021,true,311,311,316,2
+Steering Failure,2021,false,292,79,106,0
+Passenger Distraction,2021,false,274,116,141,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2021,true,258,258,258,7
+Obstruction/Debris,2021,false,226,56,72,1
+Outside Car Distraction,2021,false,218,64,97,0
+Lost Consciousness,2021,false,206,163,203,8
+Tire Failure/Inadequate,2021,false,205,54,70,0
+Illnes,2021,false,190,127,167,5
+Unsafe Speed,2021,true,165,165,213,11
+Fatigued/Drowsy,2021,false,142,54,72,0
+Pavement Defective,2021,false,136,55,71,0
+Traffic Control Disregarded,2021,true,130,130,150,1
+View Obstructed/Limited,2021,true,123,123,129,1
+Failure to Keep Right,2021,false,121,43,59,0
+Glare,2021,false,120,41,58,0
+Drugs (illegal),2021,false,114,62,88,0
+Driverless/Runaway Vehicle,2021,false,113,22,25,0
+Animals Action,2021,false,98,11,13,0
+Accelerator Defective,2021,false,88,35,62,0
+Aggressive Driving/Road Rage,2021,true,82,82,93,0
+Driver Inexperience,2021,true,80,80,91,2
+Turning Improperly,2021,true,79,79,82,1
+Passing Too Closely,2021,true,61,61,64,0
+Passing or Lane Usage Improper,2021,true,59,59,74,0
+Traffic Control Device Improper/Non-Working,2021,false,54,28,42,0
+Cell Phone (hand-Held),2021,false,54,21,30,0
+Glare,2021,true,50,50,53,1
+Physical Disability,2021,false,45,33,37,1
+Other Vehicular,2021,true,36,36,48,0
+Alcohol Involvement,2021,true,31,31,52,4
+Lane Marking Improper/Inadequate,2021,false,30,5,10,0
+Following Too Closely,2021,true,27,27,43,1
+Tinted Windows,2021,false,26,8,10,1
+Using On Board Navigation Device,2021,false,17,8,13,0
+Pavement Slippery,2021,true,17,17,19,0
+Reaction to Uninvolved Vehicle,2021,true,16,16,19,0
+Other Electronic Device,2021,false,16,9,10,0
+Prescription Medication,2021,false,14,7,9,0
+Outside Car Distraction,2021,true,13,13,15,0
+Vehicle Vandalism,2021,false,13,1,2,0
+Headlights Defective,2021,false,12,7,7,0
+Brakes Defective,2021,true,11,11,15,0
+Other Lighting Defects,2021,false,10,1,1,0
+Tow Hitch Defective,2021,false,10,0,0,0
+Eating or Drinking,2021,false,9,4,6,0
+Shoulders Defective/Improper,2021,false,7,1,1,0
+Texting,2021,false,6,0,0,0
+Cell Phone (hands-free),2021,false,6,3,4,0
+Obstruction/Debris,2021,true,6,6,6,0
+Unsafe Lane Changing,2021,true,5,5,5,0
+Oversized Vehicle,2021,true,5,5,5,1
+Driverless/Runaway Vehicle,2021,true,4,4,4,0
+Passenger Distraction,2021,true,4,4,4,0
+Fatigued/Drowsy,2021,true,4,4,4,0
+Accelerator Defective,2021,true,2,2,2,0
+Lost Consciousness,2021,true,2,2,5,0
+Windshield Inadequate,2021,false,2,0,0,0
+Listening/Using Headphones,2021,false,2,2,2,0
+Lane Marking Improper/Inadequate,2021,true,2,2,2,0
+Drugs (illegal),2021,true,2,2,3,0
+Illnes,2021,true,2,2,4,0
+Tinted Windows,2021,true,2,2,2,0
+Failure to Keep Right,2021,true,2,2,2,0
+Other Lighting Defects,2021,true,1,1,1,0
+Physical Disability,2021,true,1,1,1,0
+Tire Failure/Inadequate,2021,true,1,1,1,0
+Cell Phone (hand-Held),2021,true,1,1,1,0
+Tow Hitch Defective,2021,true,1,1,1,0
+Animals Action,2021,true,1,1,0,1
+Windshield Inadequate,2021,true,1,1,1,0
+Driver Inattention/Distraction,2022,false,23661,8162,11019,12
+Unspecified,2022,false,22881,5260,7196,25
+Following Too Closely,2022,false,6689,2709,4011,0
+Failure to Yield Right-of-Way,2022,false,5284,2744,3685,8
+Passing or Lane Usage Improper,2022,false,4637,1203,1626,5
+Passing Too Closely,2022,false,3917,427,544,0
+Unsafe Speed,2022,false,3349,1445,2348,47
+Backing Unsafely,2022,false,2878,316,414,0
+Traffic Control Disregarded,2022,false,2770,1566,2302,13
+Other Vehicular,2022,false,2670,826,1250,2
+Unspecified,2022,true,2578,2578,2666,54
+Turning Improperly,2022,false,2313,720,936,0
+Unsafe Lane Changing,2022,false,2187,708,1055,2
+Driver Inattention/Distraction,2022,true,2186,2186,2323,22
+Failure to Yield Right-of-Way,2022,true,2130,2130,2244,19
+Driver Inexperience,2022,false,1790,553,794,6
+Alcohol Involvement,2022,false,1749,559,890,5
+Reaction to Uninvolved Vehicle,2022,false,1366,517,731,0
+Pavement Slippery,2022,false,835,313,452,0
+View Obstructed/Limited,2022,false,801,325,428,3
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2022,false,741,535,558,3
+Aggressive Driving/Road Rage,2022,false,713,206,315,4
+Fell Asleep,2022,false,520,196,272,2
+Brakes Defective,2022,false,440,195,310,0
+Oversized Vehicle,2022,false,434,40,58,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2022,true,324,324,339,9
+Backing Unsafely,2022,true,324,324,348,1
+Passenger Distraction,2022,false,264,146,188,0
+Steering Failure,2022,false,225,60,75,0
+Obstruction/Debris,2022,false,211,65,111,1
+Unsafe Speed,2022,true,207,207,250,15
+Outside Car Distraction,2022,false,194,61,80,0
+Lost Consciousness,2022,false,182,130,154,6
+Illnes,2022,false,178,127,177,2
+Tire Failure/Inadequate,2022,false,174,58,94,1
+Traffic Control Disregarded,2022,true,152,152,183,7
+Glare,2022,false,136,49,60,0
+Fatigued/Drowsy,2022,false,127,62,83,0
+View Obstructed/Limited,2022,true,121,121,129,0
+Pavement Defective,2022,false,118,58,65,3
+Failure to Keep Right,2022,false,109,38,51,0
+Driverless/Runaway Vehicle,2022,false,92,13,16,0
+Aggressive Driving/Road Rage,2022,true,91,91,96,3
+Turning Improperly,2022,true,90,90,93,0
+Driver Inexperience,2022,true,88,88,101,1
+Animals Action,2022,false,84,18,18,0
+Drugs (illegal),2022,false,76,38,55,2
+Passing or Lane Usage Improper,2022,true,63,63,68,0
+Passing Too Closely,2022,true,62,62,66,0
+Accelerator Defective,2022,false,61,28,47,0
+Glare,2022,true,59,59,61,0
+Physical Disability,2022,false,50,36,51,1
+Traffic Control Device Improper/Non-Working,2022,false,46,23,43,0
+Alcohol Involvement,2022,true,42,42,68,4
+Cell Phone (hand-Held),2022,false,41,16,22,0
+Lane Marking Improper/Inadequate,2022,false,38,12,16,0
+Other Vehicular,2022,true,33,33,36,0
+Following Too Closely,2022,true,27,27,31,0
+Reaction to Uninvolved Vehicle,2022,true,22,22,27,0
+Pavement Slippery,2022,true,21,21,25,0
+Other Lighting Defects,2022,false,18,6,11,0
+Tinted Windows,2022,false,16,7,8,0
+Outside Car Distraction,2022,true,16,16,17,0
+Prescription Medication,2022,false,14,5,7,0
+Using On Board Navigation Device,2022,false,13,2,3,0
+Unsafe Lane Changing,2022,true,13,13,15,0
+Vehicle Vandalism,2022,false,13,1,2,0
+Oversized Vehicle,2022,true,12,12,11,1
+Tow Hitch Defective,2022,false,11,0,0,0
+Passenger Distraction,2022,true,11,11,12,0
+Eating or Drinking,2022,false,10,6,7,0
+Other Electronic Device,2022,false,9,4,6,0
+Driverless/Runaway Vehicle,2022,true,9,9,9,0
+Brakes Defective,2022,true,8,8,9,0
+Headlights Defective,2022,false,8,6,7,0
+Drugs (illegal),2022,true,5,5,5,0
+Texting,2022,false,5,2,2,0
+Obstruction/Debris,2022,true,5,5,5,0
+Listening/Using Headphones,2022,false,4,3,6,0
+Steering Failure,2022,true,4,4,6,1
+Tinted Windows,2022,true,4,4,4,0
+Cell Phone (hand-Held),2022,true,3,3,3,0
+Cell Phone (hands-free),2022,false,3,2,2,0
+Fell Asleep,2022,true,3,3,3,0
+Shoulders Defective/Improper,2022,false,3,2,2,0
+Physical Disability,2022,true,3,3,3,0
+Traffic Control Device Improper/Non-Working,2022,true,2,2,2,0
+Headlights Defective,2022,true,2,2,2,0
+Illnes,2022,true,2,2,4,0
+Windshield Inadequate,2022,false,2,0,0,0
+Failure to Keep Right,2022,true,2,2,2,0
+Accelerator Defective,2022,true,1,1,2,0
+Animals Action,2022,true,1,1,1,0
+Other Lighting Defects,2022,true,1,1,1,0
+Driver Inattention/Distraction,2023,false,21920,8286,11393,24
+Unspecified,2023,false,21051,5719,7935,29
+Following Too Closely,2023,false,6084,2705,4121,1
+Failure to Yield Right-of-Way,2023,false,4587,2626,3606,7
+Passing or Lane Usage Improper,2023,false,4224,1272,1704,5
+Unsafe Speed,2023,false,3557,1638,2638,46
+Passing Too Closely,2023,false,3157,406,510,0
+Other Vehicular,2023,false,2847,1024,1511,2
+Traffic Control Disregarded,2023,false,2729,1715,2533,24
+Unspecified,2023,true,2641,2641,2752,49
+Backing Unsafely,2023,false,2588,295,375,0
+Driver Inattention/Distraction,2023,true,2191,2191,2370,22
+Turning Improperly,2023,false,2168,830,1154,0
+Failure to Yield Right-of-Way,2023,true,2011,2011,2111,13
+Driver Inexperience,2023,false,1997,691,938,12
+Unsafe Lane Changing,2023,false,1892,660,1038,0
+Alcohol Involvement,2023,false,1714,621,954,3
+Reaction to Uninvolved Vehicle,2023,false,1081,467,666,4
+Aggressive Driving/Road Rage,2023,false,761,233,385,1
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2023,false,715,559,586,4
+View Obstructed/Limited,2023,false,701,300,409,0
+Pavement Slippery,2023,false,531,236,355,0
+Fell Asleep,2023,false,447,182,277,0
+Oversized Vehicle,2023,false,363,53,75,0
+Brakes Defective,2023,false,361,172,285,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2023,true,307,307,330,1
+Backing Unsafely,2023,true,305,305,323,0
+Passenger Distraction,2023,false,251,126,160,0
+Unsafe Speed,2023,true,239,239,322,6
+Outside Car Distraction,2023,false,222,78,107,0
+Steering Failure,2023,false,208,56,81,0
+Lost Consciousness,2023,false,201,167,215,5
+Obstruction/Debris,2023,false,199,68,90,0
+Traffic Control Disregarded,2023,true,180,180,206,4
+Illnes,2023,false,178,119,155,0
+Tire Failure/Inadequate,2023,false,158,41,62,0
+View Obstructed/Limited,2023,true,128,128,135,1
+Failure to Keep Right,2023,false,119,38,52,0
+Driver Inexperience,2023,true,113,113,124,2
+Aggressive Driving/Road Rage,2023,true,105,105,128,1
+Driverless/Runaway Vehicle,2023,false,98,16,20,1
+Glare,2023,false,96,39,54,0
+Turning Improperly,2023,true,91,91,95,0
+Fatigued/Drowsy,2023,false,90,36,50,0
+Pavement Defective,2023,false,88,43,52,1
+Passing Too Closely,2023,true,82,82,86,0
+Animals Action,2023,false,80,21,25,0
+Drugs (illegal),2023,false,77,34,44,0
+Passing or Lane Usage Improper,2023,true,73,73,84,0
+Accelerator Defective,2023,false,62,26,36,0
+Alcohol Involvement,2023,true,48,48,73,4
+Cell Phone (hand-Held),2023,false,38,12,14,0
+Glare,2023,true,34,34,40,0
+Traffic Control Device Improper/Non-Working,2023,false,33,20,35,0
+Physical Disability,2023,false,32,23,35,0
+Following Too Closely,2023,true,32,32,40,0
+Other Vehicular,2023,true,30,30,33,0
+Lane Marking Improper/Inadequate,2023,false,29,10,16,0
+Pavement Slippery,2023,true,23,23,24,1
+Reaction to Uninvolved Vehicle,2023,true,21,21,24,0
+Outside Car Distraction,2023,true,19,19,20,0
+Tinted Windows,2023,false,19,10,14,0
+Prescription Medication,2023,false,18,6,7,0
+Vehicle Vandalism,2023,false,15,3,6,0
+Tow Hitch Defective,2023,false,13,2,2,0
+Passenger Distraction,2023,true,11,11,13,0
+Brakes Defective,2023,true,11,11,18,0
+Oversized Vehicle,2023,true,10,10,7,3
+Other Electronic Device,2023,false,9,3,5,0
+Unsafe Lane Changing,2023,true,9,9,9,0
+Headlights Defective,2023,false,8,6,6,0
+Using On Board Navigation Device,2023,false,7,3,3,0
+Driverless/Runaway Vehicle,2023,true,7,7,7,0
+Eating or Drinking,2023,false,6,3,4,0
+Fell Asleep,2023,true,6,6,5,1
+Tinted Windows,2023,true,6,6,5,2
+Illnes,2023,true,5,5,12,0
+Other Lighting Defects,2023,false,4,4,5,0
+Drugs (illegal),2023,true,4,4,15,0
+Fatigued/Drowsy,2023,true,3,3,4,0
+Obstruction/Debris,2023,true,3,3,3,0
+Other Lighting Defects,2023,true,3,3,4,0
+Cell Phone (hands-free),2023,false,3,3,3,0
+Windshield Inadequate,2023,false,3,1,1,0
+Steering Failure,2023,true,2,2,3,0
+Shoulders Defective/Improper,2023,false,2,1,2,0
+Texting,2023,false,2,0,0,0
+Lost Consciousness,2023,true,2,2,5,1
+Accelerator Defective,2023,true,2,2,5,0
+Texting,2023,true,1,1,1,0
+Physical Disability,2023,true,1,1,2,0
+Animals Action,2023,true,1,1,1,0
+Cell Phone (hand-Held),2023,true,1,1,1,0
+Failure to Keep Right,2023,true,1,1,1,0
+Prescription Medication,2023,true,1,1,1,0
+Pavement Defective,2023,true,1,1,1,0
+Unspecified,2024,false,20500,6067,8598,39
+Driver Inattention/Distraction,2024,false,19886,7836,10863,13
+Following Too Closely,2024,false,5407,2522,3758,1
+Failure to Yield Right-of-Way,2024,false,4101,2413,3246,6
+Passing or Lane Usage Improper,2024,false,3663,1214,1636,8
+Unsafe Speed,2024,false,3238,1554,2547,23
+Passing Too Closely,2024,false,2923,408,556,1
+Unspecified,2024,true,2821,2821,2921,70
+Other Vehicular,2024,false,2817,1019,1557,4
+Backing Unsafely,2024,false,2396,315,399,0
+Traffic Control Disregarded,2024,false,2396,1512,2300,16
+Driver Inattention/Distraction,2024,true,2318,2318,2485,17
+Failure to Yield Right-of-Way,2024,true,2180,2180,2301,16
+Turning Improperly,2024,false,2065,748,1007,1
+Driver Inexperience,2024,false,1910,729,1036,5
+Unsafe Lane Changing,2024,false,1787,706,1129,1
+Alcohol Involvement,2024,false,1741,614,931,7
+Reaction to Uninvolved Vehicle,2024,false,958,421,647,1
+Aggressive Driving/Road Rage,2024,false,770,234,370,1
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2024,false,752,572,612,5
+View Obstructed/Limited,2024,false,749,333,451,1
+Pavement Slippery,2024,false,623,279,416,2
+Fell Asleep,2024,false,368,148,208,0
+Oversized Vehicle,2024,false,362,52,81,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2024,true,352,352,375,2
+Backing Unsafely,2024,true,348,348,362,1
+Brakes Defective,2024,false,302,152,228,0
+Passenger Distraction,2024,false,261,139,165,0
+Traffic Control Disregarded,2024,true,208,208,237,4
+Lost Consciousness,2024,false,207,177,279,6
+Unsafe Speed,2024,true,204,204,235,7
+Obstruction/Debris,2024,false,188,61,95,0
+Steering Failure,2024,false,181,55,72,0
+Outside Car Distraction,2024,false,180,64,97,0
+Tire Failure/Inadequate,2024,false,168,67,94,0
+Illnes,2024,false,146,102,156,1
+View Obstructed/Limited,2024,true,145,145,152,1
+Glare,2024,false,111,43,67,0
+Aggressive Driving/Road Rage,2024,true,109,109,131,0
+Driverless/Runaway Vehicle,2024,false,101,25,32,1
+Pavement Defective,2024,false,98,46,56,1
+Driver Inexperience,2024,true,89,89,91,0
+Failure to Keep Right,2024,false,88,33,50,0
+Turning Improperly,2024,true,83,83,89,0
+Fatigued/Drowsy,2024,false,81,40,51,0
+Animals Action,2024,false,79,24,32,0
+Passing or Lane Usage Improper,2024,true,68,68,78,0
+Drugs (illegal),2024,false,65,28,39,0
+Glare,2024,true,65,65,72,0
+Accelerator Defective,2024,false,55,21,31,0
+Passing Too Closely,2024,true,54,54,61,0
+Other Vehicular,2024,true,53,53,66,0
+Lane Marking Improper/Inadequate,2024,false,49,31,54,0
+Cell Phone (hand-Held),2024,false,47,16,22,0
+Alcohol Involvement,2024,true,43,43,68,2
+Following Too Closely,2024,true,32,32,36,0
+Traffic Control Device Improper/Non-Working,2024,false,29,19,27,0
+Physical Disability,2024,false,27,17,25,0
+Reaction to Uninvolved Vehicle,2024,true,26,26,31,1
+Tinted Windows,2024,false,15,6,7,0
+Pavement Slippery,2024,true,15,15,15,0
+Passenger Distraction,2024,true,14,14,14,0
+Outside Car Distraction,2024,true,13,13,12,1
+Prescription Medication,2024,false,12,7,10,0
+Tow Hitch Defective,2024,false,12,1,1,0
+Oversized Vehicle,2024,true,12,12,14,0
+Unsafe Lane Changing,2024,true,11,11,13,0
+Brakes Defective,2024,true,11,11,17,0
+Headlights Defective,2024,false,11,2,2,0
+Eating or Drinking,2024,false,10,3,3,0
+Other Lighting Defects,2024,false,8,4,10,0
+Vehicle Vandalism,2024,false,7,3,7,0
+Using On Board Navigation Device,2024,false,7,3,3,0
+Failure to Keep Right,2024,true,6,6,6,0
+Lane Marking Improper/Inadequate,2024,true,6,6,6,0
+Obstruction/Debris,2024,true,5,5,5,0
+Windshield Inadequate,2024,false,5,3,4,0
+Other Electronic Device,2024,false,5,2,3,0
+Cell Phone (hands-free),2024,false,5,2,4,0
+Driverless/Runaway Vehicle,2024,true,5,5,6,0
+Accelerator Defective,2024,true,5,5,7,1
+Shoulders Defective/Improper,2024,false,5,0,0,0
+Tinted Windows,2024,true,4,4,5,0
+Other Lighting Defects,2024,true,4,4,3,1
+Illnes,2024,true,4,4,8,0
+Drugs (illegal),2024,true,3,3,5,0
+Listening/Using Headphones,2024,false,3,2,2,0
+Texting,2024,false,2,1,1,0
+Windshield Inadequate,2024,true,2,2,2,0
+Fatigued/Drowsy,2024,true,2,2,5,0
+Cell Phone (hand-Held),2024,true,2,2,2,0
+Physical Disability,2024,true,2,2,2,0
+Vehicle Vandalism,2024,true,2,2,2,0
+Lost Consciousness,2024,true,2,2,4,0
+Fell Asleep,2024,true,2,2,3,0
+Cell Phone (hands-free),2024,true,1,1,2,0
+Eating or Drinking,2024,true,1,1,1,0
+Tow Hitch Defective,2024,true,1,1,1,0
+Pavement Defective,2024,true,1,1,2,0
+Unspecified,2025,false,20004,5844,8176,25
+Driver Inattention/Distraction,2025,false,18636,7245,9905,11
+Following Too Closely,2025,false,4655,2134,3079,0
+Failure to Yield Right-of-Way,2025,false,3558,2084,2785,5
+Passing or Lane Usage Improper,2025,false,3351,1113,1533,9
+Other Vehicular,2025,false,3178,1207,1816,1
+Passing Too Closely,2025,false,2653,384,497,0
+Unsafe Speed,2025,false,2620,1288,2093,27
+Unspecified,2025,true,2615,2615,2697,60
+Backing Unsafely,2025,false,2273,309,383,0
+Failure to Yield Right-of-Way,2025,true,2202,2202,2306,18
+Driver Inattention/Distraction,2025,true,2186,2186,2320,17
+Traffic Control Disregarded,2025,false,1991,1247,1806,12
+Turning Improperly,2025,false,1862,734,1026,1
+Driver Inexperience,2025,false,1852,674,966,3
+Unsafe Lane Changing,2025,false,1790,683,1096,1
+Alcohol Involvement,2025,false,1591,567,857,1
+Reaction to Uninvolved Vehicle,2025,false,898,410,586,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2025,false,736,542,574,1
+View Obstructed/Limited,2025,false,732,321,426,0
+Pavement Slippery,2025,false,615,257,365,1
+Aggressive Driving/Road Rage,2025,false,585,173,268,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2025,true,378,378,401,3
+Fell Asleep,2025,false,364,148,233,0
+Brakes Defective,2025,false,309,149,242,0
+Oversized Vehicle,2025,false,298,43,63,0
+Backing Unsafely,2025,true,274,274,289,1
+Passenger Distraction,2025,false,257,131,170,0
+Steering Failure,2025,false,202,79,105,0
+Unsafe Speed,2025,true,191,191,239,7
+Outside Car Distraction,2025,false,190,67,105,0
+Lost Consciousness,2025,false,177,142,184,4
+Obstruction/Debris,2025,false,169,52,63,0
+View Obstructed/Limited,2025,true,165,165,169,3
+Traffic Control Disregarded,2025,true,154,154,176,9
+Illnes,2025,false,152,108,152,4
+Aggressive Driving/Road Rage,2025,true,109,109,128,1
+Fatigued/Drowsy,2025,false,105,46,64,0
+Tire Failure/Inadequate,2025,false,102,36,57,0
+Turning Improperly,2025,true,101,101,111,0
+Pavement Defective,2025,false,92,54,76,0
+Glare,2025,false,83,37,55,0
+Driver Inexperience,2025,true,80,80,88,0
+Driverless/Runaway Vehicle,2025,false,80,18,29,0
+Failure to Keep Right,2025,false,72,27,34,0
+Accelerator Defective,2025,false,68,26,36,0
+Animals Action,2025,false,63,13,16,0
+Passing or Lane Usage Improper,2025,true,60,60,68,1
+Passing Too Closely,2025,true,60,60,66,0
+Other Vehicular,2025,true,49,49,53,0
+Traffic Control Device Improper/Non-Working,2025,false,47,30,51,0
+Glare,2025,true,43,43,49,0
+Following Too Closely,2025,true,39,39,45,0
+Physical Disability,2025,false,35,23,46,0
+Drugs (illegal),2025,false,33,10,14,0
+Alcohol Involvement,2025,true,32,32,56,1
+Lane Marking Improper/Inadequate,2025,false,30,7,14,0
+Cell Phone (hand-Held),2025,false,29,14,28,0
+Tinted Windows,2025,false,19,9,11,0
+Pavement Slippery,2025,true,17,17,18,0
+Passenger Distraction,2025,true,17,17,19,0
+Eating or Drinking,2025,false,17,8,13,0
+Reaction to Uninvolved Vehicle,2025,true,17,17,20,0
+Outside Car Distraction,2025,true,13,13,14,0
+Vehicle Vandalism,2025,false,13,2,6,0
+Tow Hitch Defective,2025,false,13,3,3,0
+Unsafe Lane Changing,2025,true,11,11,14,0
+Obstruction/Debris,2025,true,11,11,15,0
+Brakes Defective,2025,true,10,10,22,0
+Oversized Vehicle,2025,true,9,9,10,0
+Headlights Defective,2025,false,8,5,10,0
+Using On Board Navigation Device,2025,false,8,3,7,0
+Cell Phone (hands-free),2025,false,8,6,9,0
+Other Lighting Defects,2025,false,8,4,6,0
+Other Electronic Device,2025,false,7,4,5,0
+Prescription Medication,2025,false,7,5,7,0
+Shoulders Defective/Improper,2025,false,6,3,8,0
+Illnes,2025,true,4,4,11,0
+Accelerator Defective,2025,true,4,4,7,0
+Fell Asleep,2025,true,4,4,7,0
+Cell Phone (hand-Held),2025,true,4,4,4,0
+Driverless/Runaway Vehicle,2025,true,3,3,5,0
+Lost Consciousness,2025,true,3,3,5,2
+Texting,2025,false,3,1,1,0
+Physical Disability,2025,true,3,3,3,0
+Steering Failure,2025,true,3,3,12,0
+Windshield Inadequate,2025,false,3,2,4,0
+Failure to Keep Right,2025,true,2,2,3,0
+Tinted Windows,2025,true,2,2,2,0
+Other Lighting Defects,2025,true,2,2,3,0
+Texting,2025,true,2,2,2,0
+Listening/Using Headphones,2025,false,1,1,3,0
+Cell Phone (hands-free),2025,true,1,1,1,0
+Headlights Defective,2025,true,1,1,1,0
+Other Electronic Device,2025,true,1,1,1,0
+Tire Failure/Inadequate,2025,true,1,1,1,0
+Eating or Drinking,2025,true,1,1,2,0
+Tow Hitch Defective,2025,true,1,1,1,0
+Traffic Control Device Improper/Non-Working,2025,true,1,1,1,0
+Drugs (illegal),2025,true,1,1,1,0
+Lane Marking Improper/Inadequate,2025,true,1,1,1,0
+Unspecified,2026,false,9130,2568,3637,7
+Driver Inattention/Distraction,2026,false,7514,2853,4089,8
+Following Too Closely,2026,false,1825,810,1251,1
+Other Vehicular,2026,false,1518,537,803,0
+Passing or Lane Usage Improper,2026,false,1319,424,595,0
+Failure to Yield Right-of-Way,2026,false,1275,753,1037,0
+Passing Too Closely,2026,false,1241,173,230,0
+Unspecified,2026,true,1105,1102,1129,14
+Backing Unsafely,2026,false,1055,146,183,0
+Driver Inattention/Distraction,2026,true,980,980,1034,8
+Failure to Yield Right-of-Way,2026,true,919,919,970,6
+Unsafe Speed,2026,false,900,404,647,5
+Driver Inexperience,2026,false,864,285,410,1
+Turning Improperly,2026,false,822,296,391,1
+Traffic Control Disregarded,2026,false,743,455,699,3
+Alcohol Involvement,2026,false,742,257,405,2
+Unsafe Lane Changing,2026,false,731,299,479,1
+Pavement Slippery,2026,false,480,151,213,1
+Reaction to Uninvolved Vehicle,2026,false,306,138,240,0
+View Obstructed/Limited,2026,false,282,127,172,0
+Aggressive Driving/Road Rage,2026,false,262,89,120,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2026,false,261,202,215,0
+Oversized Vehicle,2026,false,153,19,31,0
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,2026,true,140,139,149,1
+Brakes Defective,2026,false,134,75,130,0
+Fell Asleep,2026,false,133,48,79,0
+Backing Unsafely,2026,true,118,117,121,1
+Passenger Distraction,2026,false,101,57,76,0
+Obstruction/Debris,2026,false,85,30,33,0
+Unsafe Speed,2026,true,76,76,85,0
+Steering Failure,2026,false,71,19,27,0
+Lost Consciousness,2026,false,67,44,61,1
+Outside Car Distraction,2026,false,65,24,29,0
+Traffic Control Disregarded,2026,true,61,61,72,1
+View Obstructed/Limited,2026,true,60,60,60,0
+36,2026,false,51,17,20,0
+Tire Failure/Inadequate,2026,false,48,11,16,0
+Driver Inexperience,2026,true,45,44,49,1
+Glare,2026,false,43,17,32,0
+Illnes,2026,false,41,28,38,1
+Pavement Defective,2026,false,41,20,21,1
+Turning Improperly,2026,true,38,38,41,0
+Failure to Keep Right,2026,false,36,12,15,0
+Aggressive Driving/Road Rage,2026,true,32,32,37,0
+Driverless/Runaway Vehicle,2026,false,31,4,6,0
+Fatigued/Drowsy,2026,false,29,13,16,0
+37,2026,false,28,16,30,0
+Passing or Lane Usage Improper,2026,true,25,25,27,1
+Passing Too Closely,2026,true,23,23,25,0
+Drugs (illegal),2026,false,23,8,16,1
+Traffic Control Device Improper/Non-Working,2026,false,23,12,27,0
+Accelerator Defective,2026,false,22,13,18,0
+Cell Phone (hand-Held),2026,false,21,12,14,0
+Other Vehicular,2026,true,20,20,24,0
+Animals Action,2026,false,20,6,8,0
+Glare,2026,true,20,20,21,0
+Physical Disability,2026,false,19,14,24,0
+Lane Marking Improper/Inadequate,2026,false,16,7,11,0
+Following Too Closely,2026,true,15,15,18,0
+52,2026,false,15,6,11,0
+35,2026,false,14,5,5,0
+Alcohol Involvement,2026,true,14,14,27,0
+Pavement Slippery,2026,true,12,12,12,0
+Passenger Distraction,2026,true,11,11,11,0
+Outside Car Distraction,2026,true,9,9,9,0
+1,2026,false,7,1,1,0
+Using On Board Navigation Device,2026,false,7,3,3,0
+Reaction to Uninvolved Vehicle,2026,true,7,7,7,0
+Vehicle Vandalism,2026,false,6,1,2,0
+Tinted Windows,2026,false,6,3,4,0
+Obstruction/Debris,2026,true,6,6,8,0
+Tow Hitch Defective,2026,false,5,1,1,0
+Prescription Medication,2026,false,5,2,2,0
+Unsafe Lane Changing,2026,true,5,5,8,0
+Cell Phone (hands-free),2026,false,5,3,3,0
+Brakes Defective,2026,true,4,4,5,0
+Headlights Defective,2026,false,4,3,3,0
+Shoulders Defective/Improper,2026,false,3,1,1,0
+Driverless/Runaway Vehicle,2026,true,3,3,6,0
+Traffic Control Device Improper/Non-Working,2026,true,3,3,3,0
+70,2026,false,3,2,2,0
+Other Electronic Device,2026,false,2,1,2,0
+Failure to Keep Right,2026,true,2,2,4,0
+Oversized Vehicle,2026,true,2,2,2,0
+Fatigued/Drowsy,2026,true,2,2,3,0
+Other Lighting Defects,2026,false,2,2,3,0
+Windshield Inadequate,2026,false,2,0,0,0
+Cell Phone (hand-Held),2026,true,1,1,1,0
+Eating or Drinking,2026,false,1,1,2,0
+Prescription Medication,2026,true,1,1,1,0
+Lost Consciousness,2026,true,1,1,3,1
+Tire Failure/Inadequate,2026,true,1,1,1,0
+52,2026,true,1,1,1,0
+Fell Asleep,2026,true,1,1,2,0
+Eating or Drinking,2026,true,1,1,1,0
+Steering Failure,2026,true,1,1,2,0
+Physical Disability,2026,true,1,1,2,0
