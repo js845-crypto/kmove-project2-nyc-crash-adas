@@ -1,0 +1,49 @@
+// 뉴욕시 교통사고 × 자율주행 대시보드 측정값
+// 관계: dim_month[ym] 1 → N fact_monthly[ym], fact_forecast[ym]
+//       dim_factor[factor] 1 → N fact_factor_year[factor]
+//       dim_borough[borough] 1 → N fact_hour_dow_borough[borough]
+
+// ── 1페이지: 현황
+총 사고 = SUM ( fact_monthly[crashes] )
+총 부상자 = SUM ( fact_monthly[injured] )
+총 사망자 = SUM ( fact_monthly[killed] )
+부상 사고 비율 = DIVIDE ( SUM ( fact_monthly[injury_crashes] ), [총 사고] )
+보행자 사망 = SUM ( fact_monthly[ped_killed] )
+사고 전년 대비 =
+    VAR cur = [총 사고]
+    VAR prev = CALCULATE ( [총 사고], DATEADD ( dim_month[date], -1, YEAR ) )
+    RETURN DIVIDE ( cur - prev, prev )
+
+// ── 2페이지: 원인
+원인별 사고 = SUM ( fact_factor_year[crashes] )
+원인별 부상 사고 비율 = DIVIDE ( SUM ( fact_factor_year[injury_crashes] ), [원인별 사고] )
+운전자 요인 비중 =
+    DIVIDE (
+        CALCULATE ( [원인별 사고], dim_factor[human_error] = 1 ),
+        [원인별 사고]
+    )
+운전자 요인 비중(원인 기록 사고) =
+    DIVIDE (
+        CALCULATE ( [원인별 사고], dim_factor[human_error] = 1 ),
+        CALCULATE ( [원인별 사고], dim_factor[factor_group] <> "기타·미상" )
+    )
+인지·운전불능 비중(원인 기록 사고) =
+    DIVIDE (
+        CALCULATE ( [원인별 사고], dim_factor[av_preventable] = 1 ),
+        CALCULATE ( [원인별 사고], dim_factor[factor_group] <> "기타·미상" )
+    )
+
+// ── 3페이지: 시간·지역
+시간대 사고 = SUM ( fact_hour_dow_borough[crashes] )
+시간대 부상 사고 비율 =
+    DIVIDE ( SUM ( fact_hour_dow_borough[injury_crashes] ), [시간대 사고] )
+
+// ── 4페이지: 예측·시나리오
+예측 사고 = SUM ( fact_forecast[사고_예측] )
+예측 부상자 = SUM ( fact_forecast[부상자_예측] )
+ADAS 전면 보급 시 감소 사고 =
+    CALCULATE ( SUM ( fact_scenario[감소 사고] ), fact_scenario[시나리오] = "B. ADAS 전면 보급" )
+자율주행 시 감소 부상자 =
+    CALCULATE ( SUM ( fact_scenario[감소 부상자] ), fact_scenario[시나리오] = "C. 자율주행 (IIHS 기준)" )
+XGBoost ROC-AUC =
+    CALCULATE ( MAX ( fact_model_metrics[ROC-AUC] ), fact_model_metrics[모델] = "XGBoost" )

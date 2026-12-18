@@ -1,0 +1,65 @@
+﻿factor,factor_ko,factor_group,human_error,iihs_type,av_preventable,adas_tech,adas_eff_crash,adas_eff_injury,group_order
+Driver Inattention/Distraction,운전 부주의·주의 분산,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Passenger Distraction,동승자로 인한 주의 분산,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Outside Car Distraction,차 밖 요인으로 인한 주의 분산,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Cell Phone (hand-Held),휴대전화 사용(손에 들고),주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Cell Phone (hands-free),휴대전화 사용(핸즈프리),주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Texting,문자 메시지,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Using On Board Navigation Device,내비게이션 조작,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Other Electronic Device,기타 전자기기,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Listening/Using Headphones,헤드폰 사용,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Eating or Drinking,음식 섭취,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+View Obstructed/Limited,시야 가림,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Glare,눈부심,주의 분산·인지 오류,1,인지,1,,0.0,0.0,1
+Failure to Yield Right-of-Way,양보 의무 위반,판단·조작 실수,1,판단·조작,0,,0.0,0.0,2
+Traffic Control Disregarded,신호·표지 무시,판단·조작 실수,1,판단·조작,0,,0.0,0.0,2
+Turning Improperly,부적절한 회전,판단·조작 실수,1,판단·조작,0,,0.0,0.0,2
+Driver Inexperience,운전 미숙,판단·조작 실수,1,판단·조작,0,,0.0,0.0,2
+Reaction to Uninvolved Vehicle,다른 차량에 대한 반응,판단·조작 실수,1,판단·조작,0,,0.0,0.0,2
+Reaction to Other Uninvolved Vehicle,다른 차량에 대한 반응,판단·조작 실수,1,판단·조작,0,,0.0,0.0,2
+Following Too Closely,안전거리 미확보,안전거리 미확보,1,판단·조작,0,자동긴급제동(AEB),0.5,0.56,3
+Unsafe Lane Changing,무리한 차로 변경,차로 변경·통행 위반,1,판단·조작,0,후측방 경고(BSD),0.14,0.23,4
+Passing or Lane Usage Improper,부적절한 추월·차로 이용,차로 변경·통행 위반,1,판단·조작,0,차로 이탈 경고(LDW),0.11,0.21,4
+Passing Too Closely,근접 추월,차로 변경·통행 위반,1,판단·조작,0,후측방 경고(BSD),0.14,0.23,4
+Failure to Keep Right,우측 통행 위반,차로 변경·통행 위반,1,판단·조작,0,차로 이탈 경고(LDW),0.11,0.21,4
+Unsafe Speed,과속,과속·난폭 운전,1,판단·조작,0,,0.0,0.0,5
+Aggressive Driving/Road Rage,난폭 운전,과속·난폭 운전,1,판단·조작,0,,0.0,0.0,5
+Backing Unsafely,부주의한 후진,후진,1,판단·조작,0,후방 자동제동,0.78,0.78,6
+Alcohol Involvement,음주,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Drugs (illegal),약물(불법),음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Prescription Medication,처방약 복용,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Fell Asleep,졸음(잠듦),음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Fatigued/Drowsy,피로·졸음,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Lost Consciousness,의식 상실,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Illnes,운전 중 질병,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Illness,운전 중 질병,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Physical Disability,신체 장애,음주·약물·졸음·건강,1,운전불능,1,,0.0,0.0,7
+Brakes Defective,브레이크 결함,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Steering Failure,조향 장치 고장,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Tire Failure/Inadequate,타이어 결함,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Accelerator Defective,가속 장치 결함,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Headlights Defective,전조등 결함,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Other Lighting Defects,기타 등화 결함,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Tow Hitch Defective,견인 장치 결함,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Windshield Inadequate,앞유리 불량,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Tinted Windows,짙은 선팅,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Oversized Vehicle,대형 차량,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Driverless/Runaway Vehicle,운전자 없는 차량 이동,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Vehicle Vandalism,차량 파손 행위,차량 결함,0,해당 없음,0,,0.0,0.0,8
+Pavement Slippery,노면 미끄러움,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Pavement Defective,노면 파손,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Obstruction/Debris,장애물·낙하물,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Traffic Control Device Improper/Non-Working,신호기 고장·부적절,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Lane Marking Improper/Inadequate,차선 표시 불량,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Shoulders Defective/Improper,갓길 불량,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Animals Action,동물 출현,도로·환경,0,해당 없음,0,,0.0,0.0,9
+Pedestrian/Bicyclist/Other Pedestrian Error/Confusion,보행자·자전거 이용자 실수,보행자·자전거 측 요인,0,해당 없음,0,,0.0,0.0,10
+Other Vehicular,기타 차량 요인,기타·미상,0,해당 없음,0,,0.0,0.0,11
+Unspecified,미상,기타·미상,0,해당 없음,0,,0.0,0.0,11
+1,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
+35,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
+36,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
+37,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
+52,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
+70,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
+80,기타(코드 오류),기타·미상,0,해당 없음,0,,0.0,0.0,11
